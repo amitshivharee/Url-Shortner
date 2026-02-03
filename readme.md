@@ -31,7 +31,7 @@ yaha par req,res ka access nhi hota to yaha errors ko through krte  aur wo sab p
 # baaki mainly inme services me use krte apperror ko jaise conflicterror hogya ya notfounderror hogya
 
 
-# error me phaste ta bau ch** jaati 
+# error me phaste to problem aa jaati
 # abhi 1:43 par to duplicacy error to dao de raha 
 
 
